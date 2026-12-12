@@ -1,82 +1,92 @@
 {
-  "metrics_history": [
-    {
-      "date": "2026-10-17",
-      "kiseki_clicks": 1,
-      "kiseki_impressions": 53,
-      "hojo_clicks": 0,
-      "hojo_impressions": 0,
-      "avg_position": 22.5,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 10/14; AdSense kiseki 30days"
-    },
-    {
-      "date": "2026-10-24",
-      "kiseki_clicks": 1,
-      "kiseki_impressions": 67,
-      "hojo_clicks": 0,
-      "hojo_impressions": 0,
-      "avg_position": 14,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 10/22; AdSense kiseki 30days"
-    },
-    {
-      "date": "2026-11-07",
-      "kiseki_clicks": 1,
-      "kiseki_impressions": 130,
-      "hojo_clicks": 0,
-      "hojo_impressions": 18,
-      "avg_position": 8.6,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 11/05; AdSense kiseki 30days"
-    },
-    {
-      "date": "2026-11-14",
-      "kiseki_clicks": 1,
-      "kiseki_impressions": 149,
-      "hojo_clicks": 0,
-      "hojo_impressions": 18,
-      "avg_position": 9.5,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 11/11; AdSense kiseki 30days PV86"
-    },
-    {
-      "date": "2026-11-22",
-      "kiseki_clicks": 6,
-      "kiseki_impressions": 175,
-      "hojo_clicks": 0,
-      "hojo_impressions": 18,
-      "avg_position": 12,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 11/19; AdSense kiseki 30days PV95"
-    },
-    {
-      "date": "2026-12-06",
-      "kiseki_clicks": 7,
-      "kiseki_impressions": 157,
-      "hojo_clicks": 0,
-      "hojo_impressions": 0,
-      "avg_position": 19.5,
-      "revenue_jpy": 1,
-      "note": "GSC 28days to 12/03; AdSense kiseki 30days PV168"
-    }
-  ],
-  "index_status": {
-    "date": "2026-12-06",
-    "not_indexed": 598,
-    "indexed": 82,
-    "discovered_not_indexed": 277,
-    "crawled_not_indexed": 128,
-    "duplicate": 1,
-    "not_found_404": 140,
-    "alt_canonical": 48,
-    "redirect": 4
+ "metrics_history": [
+  {
+   "date": "2026-10-17",
+   "kiseki_clicks": 1,
+   "kiseki_impressions": 53,
+   "hojo_clicks": 0,
+   "hojo_impressions": 0,
+   "avg_position": 22.5,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 10/14; AdSense kiseki 30days"
   },
-  "mirai_eco": {
-    "date": "2026-12-06",
-    "gx_pct": 80,
-    "choki_zeh_pct": 55,
-    "reform_pct": 19,
-    "note": "yoyaku ended 11/16; as of 12-06 0:00"
+  {
+   "date": "2026-10-24",
+   "kiseki_clicks": 1,
+   "kiseki_impressions": 67,
+   "hojo_clicks": 0,
+   "hojo_impressions": 0,
+   "avg_position": 14,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 10/22; AdSense kiseki 30days"
+  },
+  {
+   "date": "2026-11-07",
+   "kiseki_clicks": 1,
+   "kiseki_impressions": 130,
+   "hojo_clicks": 0,
+   "hojo_impressions": 18,
+   "avg_position": 8.6,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 11/05; AdSense kiseki 30days"
+  },
+  {
+   "date": "2026-11-14",
+   "kiseki_clicks": 1,
+   "kiseki_impressions": 149,
+   "hojo_clicks": 0,
+   "hojo_impressions": 18,
+   "avg_position": 9.5,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 11/11; AdSense kiseki 30days PV86"
+  },
+  {
+   "date": "2026-11-22",
+   "kiseki_clicks": 6,
+   "kiseki_impressions": 175,
+   "hojo_clicks": 0,
+   "hojo_impressions": 18,
+   "avg_position": 12,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 11/19; AdSense kiseki 30days PV95"
+  },
+  {
+   "date": "2026-12-06",
+   "kiseki_clicks": 7,
+   "kiseki_impressions": 157,
+   "hojo_clicks": 0,
+   "hojo_impressions": 0,
+   "avg_position": 19.5,
+   "revenue_jpy": 1,
+   "note": "GSC 28days to 12/03; AdSense kiseki 30days PV168"
+  },
+  {
+   "date": "2026-12-13",
+   "kiseki_clicks": 8,
+   "kiseki_impressions": 212,
+   "hojo_clicks": 0,
+   "hojo_impressions": 0,
+   "avg_position": 19.7,
+   "revenue_jpy": 3,
+   "note": "GSC 28days to 12/10; AdSense kiseki 30days PV216"
   }
+ ],
+ "index_status": {
+  "date": "2026-12-13",
+  "not_indexed": 600,
+  "indexed": 86,
+  "discovered_not_indexed": 267,
+  "crawled_not_indexed": 130,
+  "duplicate": 1,
+  "not_found_404": 142,
+  "alt_canonical": 56,
+  "redirect": 4
+ },
+ "mirai_eco": {
+  "date": "2026-12-12",
+  "gx_pct": 81,
+  "choki_zeh_pct": 57,
+  "reform_pct": 21,
+  "note": "tebiki 2026-12-09 ver. checked; deadline 12/31"
+ }
 }
